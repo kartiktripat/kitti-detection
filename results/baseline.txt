@@ -1,0 +1,19 @@
+Zero-shot baseline: torchvision Faster R-CNN MobileNetV3-Large FPN, COCO weights, no fine-tuning
+Data: KITTI val split, 375 images, no score threshold (model floor 0.05, max 100 detections per image)
+Class mapping: COCO car->Car, person->Pedestrian, bicycle->Cyclist
+Metric: torchmetrics MeanAveragePrecision, COCO protocol (IoU 0.5:0.95), box_format xyxy
+
+map        0.189
+map_50     0.412
+map_75     0.149
+map_small  0.049
+map_medium 0.168
+map_large  0.314
+
+Per-class AP (IoU 0.5:0.95)
+Car        0.356
+Pedestrian 0.205
+Cyclist    0.007
+
+Car+Pedestrian mean: 0.281
+Predictions vs ground truth: Car 8604/1388, Pedestrian 2543/268, Cyclist 1040/92
