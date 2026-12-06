@@ -1,0 +1,110 @@
+epoch 1/10 train loss 0.624 (131s)
+map 0.304
+map_50 0.587
+map_75 0.278
+map_small 0.09
+map_medium 0.288
+map_large 0.524
+Car 0.477
+Pedestrian 0.242
+Cyclist 0.193
+Car+Pedestrian mean 0.359
+epoch 2/10 train loss 0.581 (129s)
+map 0.337
+map_50 0.639
+map_75 0.319
+map_small 0.094
+map_medium 0.336
+map_large 0.542
+Car 0.495
+Pedestrian 0.266
+Cyclist 0.251
+Car+Pedestrian mean 0.38
+epoch 3/10 train loss 0.566 (126s)
+map 0.333
+map_50 0.637
+map_75 0.298
+map_small 0.1
+map_medium 0.326
+map_large 0.567
+Car 0.49
+Pedestrian 0.268
+Cyclist 0.242
+Car+Pedestrian mean 0.379
+epoch 4/10 train loss 0.552 (125s)
+map 0.36
+map_50 0.664
+map_75 0.345
+map_small 0.098
+map_medium 0.359
+map_large 0.574
+Car 0.521
+Pedestrian 0.261
+Cyclist 0.3
+Car+Pedestrian mean 0.391
+epoch 5/10 train loss 0.535 (124s)
+map 0.393
+map_50 0.697
+map_75 0.4
+map_small 0.137
+map_medium 0.395
+map_large 0.592
+Car 0.532
+Pedestrian 0.29
+Cyclist 0.358
+Car+Pedestrian mean 0.411
+epoch 6/10 train loss 0.541 (121s)
+map 0.382
+map_50 0.68
+map_75 0.378
+map_small 0.123
+map_medium 0.388
+map_large 0.582
+Car 0.54
+Pedestrian 0.269
+Cyclist 0.338
+Car+Pedestrian mean 0.405
+epoch 7/10 train loss 0.522 (117s)
+map 0.366
+map_50 0.686
+map_75 0.33
+map_small 0.15
+map_medium 0.364
+map_large 0.549
+Car 0.541
+Pedestrian 0.242
+Cyclist 0.315
+Car+Pedestrian mean 0.391
+epoch 8/10 train loss 0.521 (116s)
+map 0.379
+map_50 0.699
+map_75 0.356
+map_small 0.138
+map_medium 0.37
+map_large 0.597
+Car 0.542
+Pedestrian 0.278
+Cyclist 0.316
+Car+Pedestrian mean 0.41
+epoch 9/10 train loss 0.516 (113s)
+map 0.396
+map_50 0.712
+map_75 0.383
+map_small 0.123
+map_medium 0.397
+map_large 0.597
+Car 0.529
+Pedestrian 0.302
+Cyclist 0.356
+Car+Pedestrian mean 0.416
+epoch 10/10 train loss 0.520 (112s)
+map 0.392
+map_50 0.694
+map_75 0.395
+map_small 0.132
+map_medium 0.391
+map_large 0.599
+Car 0.54
+Pedestrian 0.277
+Cyclist 0.36
+Car+Pedestrian mean 0.409
