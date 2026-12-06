@@ -1,0 +1,11 @@
+epoch 1/1 train loss 0.630 (134s)
+map 0.314
+map_50 0.597
+map_75 0.307
+map_small 0.096
+map_medium 0.292
+map_large 0.553
+Car 0.481
+Pedestrian 0.248
+Cyclist 0.213
+Car+Pedestrian mean 0.364
