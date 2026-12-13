@@ -1,0 +1,5 @@
+misses by cause and height
+                               <25px   25-40px    >=40px
+found below 0.5                   59        47        86
+box taken by a neighbour           3        10        40
+never detected                    71        58       109
