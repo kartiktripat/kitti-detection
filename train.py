@@ -8,7 +8,7 @@ from eval_utils import evaluate, print_results
 from kitti_dataset import KittiDetection, collate_fn
 from model import build_model
 
-EPOCHS = 1  # first run is a 1-epoch check of the whole loop; raise to 10 after it works
+EPOCHS = 10  # first run is a 1-epoch check of the whole loop; raise to 10 after it works
 
 torch.manual_seed(42)
 device = torch.device("mps" if torch.backends.mps.is_available() else "cpu")
